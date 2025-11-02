@@ -1,0 +1,148 @@
+2025-11-02 14:16:57,441 - cold_mailer.core.llm_handler - WARNING - LangChain components not available: cannot import name 'content' from 'langchain_core.messages' (C:\Users\lenovo\AppData\Local\Programs\Python\Python313\Lib\site-packages\langchain_core\messages\__init__.py)
+2025-11-02 14:16:57,442 - cold_mailer.core.llm_handler - WARNING - LLM functionality will be limited
+2025-11-02 14:16:57,686 - cold_mailer.db.models - INFO - Database initialized successfully at sqlite:///h:\coldmail\data\portfolio.db
+2025-11-02 14:16:58,322 - cold_mailer.db.vector_store - ERROR - Failed to initialize ChromaDB: The sentence_transformers python package is not installed. Please install it with `pip install sentence_transformers`
+2025-11-02 14:16:58,323 - cold_mailer.db.vector_store - ERROR - ChromaDB initialization error: The sentence_transformers python package is not installed. Please install it with `pip install sentence_transformers`
+Traceback (most recent call last):
+  File "C:\Users\lenovo\AppData\Roaming\Python\Python313\site-packages\chromadb\utils\embedding_functions\sentence_transformer_embedding_function.py", line 29, in __init__
+    from sentence_transformers import SentenceTransformer
+ModuleNotFoundError: No module named 'sentence_transformers'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "h:\coldmail\cold_mailer\db\vector_store.py", line 76, in __init__
+    self.embedding_function = embedding_functions.SentenceTransformerEmbeddingFunction(
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        model_name="all-MiniLM-L6-v2"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\lenovo\AppData\Roaming\Python\Python313\site-packages\chromadb\utils\embedding_functions\sentence_transformer_embedding_function.py", line 31, in __init__
+    raise ValueError(
+        "The sentence_transformers python package is not installed. Please install it with `pip install sentence_transformers`"
+    )
+ValueError: The sentence_transformers python package is not installed. Please install it with `pip install sentence_transformers`
+2025-11-02 14:19:03,373 - cold_mailer.core.llm_handler - WARNING - LangChain components not available: cannot import name 'content' from 'langchain_core.messages' (C:\Users\lenovo\AppData\Local\Programs\Python\Python313\Lib\site-packages\langchain_core\messages\__init__.py)
+2025-11-02 14:19:03,374 - cold_mailer.core.llm_handler - WARNING - LLM functionality will be limited
+2025-11-02 14:19:03,463 - cold_mailer.db.models - INFO - Database initialized successfully at sqlite:///h:\coldmail\data\portfolio.db
+2025-11-02 14:19:03,853 - cold_mailer.db.vector_store - ERROR - Failed to initialize ChromaDB: The sentence_transformers python package is not installed. Please install it with `pip install sentence_transformers`
+2025-11-02 14:19:03,853 - cold_mailer.db.vector_store - ERROR - ChromaDB initialization error: The sentence_transformers python package is not installed. Please install it with `pip install sentence_transformers`
+Traceback (most recent call last):
+  File "C:\Users\lenovo\AppData\Roaming\Python\Python313\site-packages\chromadb\utils\embedding_functions\sentence_transformer_embedding_function.py", line 29, in __init__
+    from sentence_transformers import SentenceTransformer
+ModuleNotFoundError: No module named 'sentence_transformers'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "h:\coldmail\cold_mailer\db\vector_store.py", line 76, in __init__
+    self.embedding_function = embedding_functions.SentenceTransformerEmbeddingFunction(
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        model_name="all-MiniLM-L6-v2"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\lenovo\AppData\Roaming\Python\Python313\site-packages\chromadb\utils\embedding_functions\sentence_transformer_embedding_function.py", line 31, in __init__
+    raise ValueError(
+        "The sentence_transformers python package is not installed. Please install it with `pip install sentence_transformers`"
+    )
+ValueError: The sentence_transformers python package is not installed. Please install it with `pip install sentence_transformers`
+2025-11-02 17:00:56,199 - cold_mailer.core.llm_handler - WARNING - LangChain components not available: cannot import name 'content' from 'langchain_core.messages' (C:\Users\lenovo\AppData\Local\Programs\Python\Python313\Lib\site-packages\langchain_core\messages\__init__.py)
+2025-11-02 17:00:56,201 - cold_mailer.core.llm_handler - WARNING - LLM functionality will be limited
+2025-11-02 17:00:56,393 - __main__ - INFO - Starting Cold Mailer Pro application...
+2025-11-02 17:00:56,774 - cold_mailer.db.models - INFO - Database initialized successfully at sqlite:///h:\coldmail\data\portfolio.db
+2025-11-02 17:00:56,775 - __main__ - INFO - Database initialized successfully.
+2025-11-02 17:01:30,037 - __main__ - INFO - Starting Cold Mailer Pro application...
+2025-11-02 17:01:30,040 - cold_mailer.db.models - INFO - Database initialized successfully at sqlite:///h:\coldmail\data\portfolio.db
+2025-11-02 17:01:30,041 - __main__ - INFO - Database initialized successfully.
+2025-11-02 17:01:33,108 - __main__ - INFO - Starting Cold Mailer Pro application...
+2025-11-02 17:01:33,110 - cold_mailer.db.models - INFO - Database initialized successfully at sqlite:///h:\coldmail\data\portfolio.db
+2025-11-02 17:01:33,111 - __main__ - INFO - Database initialized successfully.
+2025-11-02 17:02:01,413 - __main__ - INFO - Starting Cold Mailer Pro application...
+2025-11-02 17:02:01,417 - cold_mailer.db.models - INFO - Database initialized successfully at sqlite:///h:\coldmail\data\portfolio.db
+2025-11-02 17:02:01,418 - __main__ - INFO - Database initialized successfully.
+2025-11-02 17:02:01,424 - cold_mailer.core.llm_handler - WARNING - LangChain components not available. LLM functionality will be limited.
+2025-11-02 17:02:01,425 - cold_mailer.core.email_sender - INFO - EmailSender initialized successfully.
+2025-11-02 17:02:43,039 - cold_mailer.db.vector_store - INFO - ChromaDB vector store initialized successfully.
+2025-11-02 17:03:09,996 - cold_mailer.db.vector_store - INFO - ChromaDB vector store initialized successfully.
+2025-11-02 17:04:09,015 - __main__ - INFO - Starting Cold Mailer Pro application...
+2025-11-02 17:04:09,018 - cold_mailer.db.models - INFO - Database initialized successfully at sqlite:///h:\coldmail\data\portfolio.db
+2025-11-02 17:04:09,018 - __main__ - INFO - Database initialized successfully.
+2025-11-02 17:05:57,398 - __main__ - INFO - Starting Cold Mailer Pro application...
+2025-11-02 17:05:57,401 - cold_mailer.db.models - INFO - Database initialized successfully at sqlite:///h:\coldmail\data\portfolio.db
+2025-11-02 17:05:57,401 - __main__ - INFO - Database initialized successfully.
+2025-11-02 17:05:57,408 - cold_mailer.core.llm_handler - WARNING - LangChain components not available. LLM functionality will be limited.
+2025-11-02 17:05:57,409 - cold_mailer.core.email_sender - INFO - EmailSender initialized successfully.
+2025-11-02 17:05:57,637 - cold_mailer.db.vector_store - INFO - ChromaDB vector store initialized successfully.
+2025-11-02 17:06:00,000 - __main__ - INFO - Starting Cold Mailer Pro application...
+2025-11-02 17:06:00,003 - cold_mailer.db.models - INFO - Database initialized successfully at sqlite:///h:\coldmail\data\portfolio.db
+2025-11-02 17:06:00,003 - __main__ - INFO - Database initialized successfully.
+2025-11-02 17:06:00,084 - cold_mailer.db.vector_store - INFO - ChromaDB vector store initialized successfully.
+2025-11-02 17:06:00,094 - cold_mailer.ui.pages.Portfolio - ERROR - Error loading projects from vector store
+2025-11-02 17:06:00,095 - cold_mailer.ui.pages.Portfolio - ERROR - Error loading projects: 'PortfolioVectorStore' object has no attribute 'get_all_portfolio_items'
+Traceback (most recent call last):
+  File "h:\coldmail\cold_mailer\ui\pages\Portfolio.py", line 73, in show
+    all_projects = vector_store.get_all_portfolio_items()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'PortfolioVectorStore' object has no attribute 'get_all_portfolio_items'. Did you mean: 'add_portfolio_item'?
+2025-11-02 17:06:09,826 - __main__ - INFO - Starting Cold Mailer Pro application...
+2025-11-02 17:06:09,829 - cold_mailer.db.models - INFO - Database initialized successfully at sqlite:///h:\coldmail\data\portfolio.db
+2025-11-02 17:06:09,830 - __main__ - INFO - Database initialized successfully.
+2025-11-02 17:06:11,651 - __main__ - INFO - Starting Cold Mailer Pro application...
+2025-11-02 17:06:11,654 - cold_mailer.db.models - INFO - Database initialized successfully at sqlite:///h:\coldmail\data\portfolio.db
+2025-11-02 17:06:11,655 - __main__ - INFO - Database initialized successfully.
+2025-11-02 17:10:19,512 - cold_mailer.core.llm_handler - WARNING - LangChain components not available: cannot import name 'content' from 'langchain_core.messages' (C:\Users\lenovo\AppData\Local\Programs\Python\Python313\Lib\site-packages\langchain_core\messages\__init__.py)
+2025-11-02 17:10:19,513 - cold_mailer.core.llm_handler - WARNING - LLM functionality will be limited
+2025-11-02 17:10:19,597 - __main__ - INFO - Starting Cold Mailer Pro application...
+2025-11-02 17:10:19,604 - cold_mailer.db.models - INFO - Database initialized successfully at sqlite:///h:\coldmail\data\portfolio.db
+2025-11-02 17:10:19,604 - __main__ - INFO - Database initialized successfully.
+2025-11-02 17:10:20,004 - __main__ - INFO - Starting Cold Mailer Pro application...
+2025-11-02 17:10:20,012 - cold_mailer.db.models - INFO - Database initialized successfully at sqlite:///h:\coldmail\data\portfolio.db
+2025-11-02 17:10:20,013 - __main__ - INFO - Database initialized successfully.
+2025-11-02 17:10:24,821 - cold_mailer.core.llm_handler - WARNING - LangChain components not available: cannot import name 'content' from 'langchain_core.messages' (C:\Users\lenovo\AppData\Local\Programs\Python\Python313\Lib\site-packages\langchain_core\messages\__init__.py)
+2025-11-02 17:10:24,823 - cold_mailer.core.llm_handler - WARNING - LLM functionality will be limited
+2025-11-02 17:10:24,871 - __main__ - INFO - Starting Cold Mailer Pro application...
+2025-11-02 17:10:25,296 - cold_mailer.db.models - INFO - Database initialized successfully at sqlite:///h:\coldmail\data\portfolio.db
+2025-11-02 17:10:25,297 - __main__ - INFO - Database initialized successfully.
+2025-11-02 17:10:43,940 - __main__ - INFO - Starting Cold Mailer Pro application...
+2025-11-02 17:10:43,943 - cold_mailer.db.models - INFO - Database initialized successfully at sqlite:///h:\coldmail\data\portfolio.db
+2025-11-02 17:10:43,944 - __main__ - INFO - Database initialized successfully.
+2025-11-02 17:10:51,814 - __main__ - INFO - Starting Cold Mailer Pro application...
+2025-11-02 17:10:51,817 - cold_mailer.db.models - INFO - Database initialized successfully at sqlite:///h:\coldmail\data\portfolio.db
+2025-11-02 17:10:51,818 - __main__ - INFO - Database initialized successfully.
+2025-11-02 17:10:54,355 - __main__ - INFO - Starting Cold Mailer Pro application...
+2025-11-02 17:10:54,360 - cold_mailer.db.models - INFO - Database initialized successfully at sqlite:///h:\coldmail\data\portfolio.db
+2025-11-02 17:10:54,361 - __main__ - INFO - Database initialized successfully.
+2025-11-02 17:11:09,956 - cold_mailer.db.vector_store - INFO - ChromaDB vector store initialized successfully.
+2025-11-02 17:11:09,970 - cold_mailer.ui.pages.Portfolio - ERROR - Error loading projects from vector store
+2025-11-02 17:11:09,971 - cold_mailer.ui.pages.Portfolio - ERROR - Error loading projects: 'PortfolioVectorStore' object has no attribute 'get_all_portfolio_items'
+Traceback (most recent call last):
+  File "h:\coldmail\cold_mailer\ui\pages\Portfolio.py", line 73, in show
+    all_projects = vector_store.get_all_portfolio_items()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'PortfolioVectorStore' object has no attribute 'get_all_portfolio_items'. Did you mean: 'add_portfolio_item'?
+2025-11-02 17:11:19,200 - __main__ - INFO - Starting Cold Mailer Pro application...
+2025-11-02 17:11:19,205 - cold_mailer.db.models - INFO - Database initialized successfully at sqlite:///h:\coldmail\data\portfolio.db
+2025-11-02 17:11:19,206 - __main__ - INFO - Database initialized successfully.
+2025-11-02 17:11:19,304 - cold_mailer.db.vector_store - INFO - ChromaDB vector store initialized successfully.
+2025-11-02 17:11:24,840 - __main__ - INFO - Starting Cold Mailer Pro application...
+2025-11-02 17:11:24,843 - cold_mailer.db.models - INFO - Database initialized successfully at sqlite:///h:\coldmail\data\portfolio.db
+2025-11-02 17:11:24,844 - __main__ - INFO - Database initialized successfully.
+2025-11-02 17:11:24,954 - cold_mailer.db.vector_store - INFO - ChromaDB vector store initialized successfully.
+2025-11-02 17:11:24,963 - cold_mailer.ui.pages.Portfolio - ERROR - Error loading projects from vector store
+2025-11-02 17:11:24,965 - cold_mailer.ui.pages.Portfolio - ERROR - Error loading projects: 'PortfolioVectorStore' object has no attribute 'get_all_portfolio_items'
+Traceback (most recent call last):
+  File "h:\coldmail\cold_mailer\ui\pages\Portfolio.py", line 73, in show
+    all_projects = vector_store.get_all_portfolio_items()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'PortfolioVectorStore' object has no attribute 'get_all_portfolio_items'. Did you mean: 'add_portfolio_item'?
+2025-11-02 17:11:28,617 - __main__ - INFO - Starting Cold Mailer Pro application...
+2025-11-02 17:11:28,620 - cold_mailer.db.models - INFO - Database initialized successfully at sqlite:///h:\coldmail\data\portfolio.db
+2025-11-02 17:11:28,620 - __main__ - INFO - Database initialized successfully.
+2025-11-02 17:11:28,628 - cold_mailer.core.llm_handler - WARNING - LangChain components not available. LLM functionality will be limited.
+2025-11-02 17:11:28,628 - cold_mailer.core.email_sender - INFO - EmailSender initialized successfully.
+2025-11-02 17:11:28,716 - cold_mailer.db.vector_store - INFO - ChromaDB vector store initialized successfully.
+2025-11-02 17:11:31,144 - __main__ - INFO - Starting Cold Mailer Pro application...
+2025-11-02 17:11:31,147 - cold_mailer.db.models - INFO - Database initialized successfully at sqlite:///h:\coldmail\data\portfolio.db
+2025-11-02 17:11:31,148 - __main__ - INFO - Database initialized successfully.
